@@ -1,5 +1,12 @@
 2026-12-21  Reini Urban  <reini.urban@gmail.com>
 
+	input: Convert struct_decl to C++ string.
+	This simplifies string handling and destruction a lot.
+	Also it fixes an Input::read_input struct_decl leak.
+	* src/input.cc (read_input): Convert struct_decl to C++ string.
+
+2026-12-21  Reini Urban  <reini.urban@gmail.com>
+
 	doc: Fix the argument types of hash and in_word_set.
 	They take a 'const char *' and a 'size_t', as the prototypes below
 	already say.
