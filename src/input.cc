@@ -25,7 +25,7 @@
 
 #include <stdio.h>
 #include <stdlib.h> /* declares exit(), free() */
-#include <string.h> /* declares strncpy(), strchr() */
+#include <string.h> /* declares strchr() */
 #include <string>   /* defines std::string */
 #include <limits.h> /* defines UCHAR_MAX etc. */
 #include "options.h"
